@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="bg-[#14214A] min-h-screen">
+      <div>
+        <div
+          class="flex flex-col items-center justify-center w-full h-[30vh] pt-[9rem]"
+        >
+          <h1 class="font-azeret-mono text-[11rem] text-[#a8b9e9] space-x-0.5">
+            COUNTER
+          </h1>
+          <h3 class="font-azeret-mono text-[#a693ea] -mt-9">
+            Count till your mouse gives up 🖱️
+          </h3>
+          <!-- //-mt-9 upar kheech ke compact bana deta hain -->
+          <div
+            class="bg-[#706195] flex flex-col items-center justify-center px-3 py-3 mt-4 rounded-2xl"
+          >
+            <h4 class="text-4xl font-rajdhani ba">Rage Counter</h4>
+            <p id="score" class="text-2xl font-rajdhani">0</p>
+          </div>
+          <div class="flex space-x-2 justify-center mt-7">
+            <button id="inc" class="bg-[#9fb7ee] rounded  px-5 py-3 font-azeret-mono">Increament</button>
+            <button id="dec" class="bg-[#9fb7ee] rounded px-5 py-3 font-azeret-mono">Decreament</button>
+            <button id="reset" class="bg-[#9fb7ee] rounded px-5 py-3 font-azeret-mono">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
